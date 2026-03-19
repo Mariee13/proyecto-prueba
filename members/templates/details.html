@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    {%extends 'master.html' %}
+
+    {%block title%}
+      Details about {{ mymember.firstname }} {{ mymember.lastname }}
+    {%endblock%}
+
+<body>
+        {%block content%}
+        <h1>Details about {{ mymember.firstname }} {{ mymember.lastname }}</h1>
+    
+
+    <p>phone: {{ mymember.phone }}</p>
+    <p>Member since: {{ mymember.joined_date}}</p>
+
+    <hr>
+
+    <p>Volver a la <a href="{% url 'members' %}">Lista de Miembros</a></p>
+       
+    
+    {%endblock%}
+
+</body>
+</html>
